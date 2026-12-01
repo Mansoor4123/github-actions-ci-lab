@@ -66,3 +66,4 @@ Create `.github/workflows/ci.yml` after this lab setup. The workflow should chec
 ## CI Status
 
 Tests run automatically on every push to `main` using GitHub Actions (`.github/workflows/ci.yml`).
+Live CI demo
